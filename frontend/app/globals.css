@@ -1,0 +1,56 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap');
+
+* {
+  box-sizing: border-box;
+}
+
+:root {
+  --color-green: #22c55e;
+  --color-red: #ef4444;
+  --color-card: #1a1a1a;
+  --color-border: #2a2a2a;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 4px; height: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #333; border-radius: 4px; }
+::-webkit-scrollbar-thumb:hover { background: #444; }
+
+/* Recharts tooltip dark */
+.recharts-tooltip-wrapper .recharts-default-tooltip {
+  background: #1a1a1a !important;
+  border: 1px solid #2a2a2a !important;
+  border-radius: 8px !important;
+  color: #e4e4e7 !important;
+}
+
+@layer components {
+  .card {
+    @apply bg-[#1a1a1a] border border-zinc-800 rounded-xl;
+  }
+  .card-sm {
+    @apply bg-[#1a1a1a] border border-zinc-800 rounded-lg;
+  }
+  .label {
+    @apply text-xs font-medium text-zinc-500 uppercase tracking-wider;
+  }
+  .value-lg {
+    @apply text-2xl font-semibold text-white;
+  }
+  .value-md {
+    @apply text-lg font-semibold text-white;
+  }
+  .btn-primary {
+    @apply bg-green-500 hover:bg-green-400 text-black text-sm font-semibold px-4 py-2 rounded-lg transition-colors disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+  .btn-ghost {
+    @apply border border-zinc-700 hover:border-zinc-500 text-zinc-400 hover:text-white text-sm px-4 py-2 rounded-lg transition-colors;
+  }
+  .positive { @apply text-green-400; }
+  .negative { @apply text-red-400; }
+}
